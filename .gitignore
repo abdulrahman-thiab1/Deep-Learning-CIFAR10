@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights and checkpoints
+*.h5
+*.hdf5
+*.ckpt
+*.ckpt.*
+saved_models/
+checkpoints/
+
+# Data files (downloaded automatically)
+*.tar.gz
+*.zip
+data/
+
+# Logs
+logs/
+*.log
